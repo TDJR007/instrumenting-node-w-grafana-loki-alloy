@@ -96,3 +96,7 @@ Add a Loki datasource pointing at `http://192.168.56.10:3100`, then in Explore:
 vagrant halt   # free RAM
 vagrant up     # resume — no reprovisioning needed
 ```
+
+## Check Out The Video
+
+[![Watch the video](./assets/Ship%20Node.js%20Logs%20to%20Grafana%20Loki%20with%20Alloy%20(Zero%20Code%20Changes).png)](https://www.youtube.com/watch?v=6WWcWSxAch4)
